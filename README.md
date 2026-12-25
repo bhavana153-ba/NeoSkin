@@ -1,13 +1,12 @@
 
-# 🌸 Neo Skin – AI-Powered Skin & Hair Analysis
+# 🌸 Neo Skin – AI-Powered Skin Analysis
 
-An AI-powered web application designed to help users explore their skin and hair conditions through image-based analysis and personalized care recommendations.
+An AI-powered web application designed to help users explore their skin conditions through image-based analysis and personalized care recommendations.
 
 ## ✨ Features
 
 - 🔍 AI-powered skin analysis
-- 💇 Hair analysis
-- 🧴 Skincare and haircare product analyzer
+- 🧴 Skincare product analyzer
 - 📅 Personalized routine planner
 - 📖 Skin journal
 - 🤖 AI assistant
@@ -23,7 +22,7 @@ An AI-powered web application designed to help users explore their skin and hair
 
 ## 🎯 Project Objective
 
-To develop an interactive platform that makes skin and hair care information more accessible through AI-powered analysis and personalized recommendations.
+To develop an interactive platform that makes skin care information more accessible through AI-powered analysis and personalized recommendations.
 
 ## 🚀 Future Enhancements
 
